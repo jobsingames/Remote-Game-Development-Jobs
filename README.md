@@ -1,7 +1,7 @@
 <!-- prettier-ignore-start -->
 # Remote Game Development Jobs — 2026
 
-<sub><small>Last updated: Dec 1, 2026 at 01:53 UTC</small></sub>
+<sub><small>Last updated: Dec 2, 2026 at 10:46 UTC</small></sub>
 
 Daily remote game development jobs curated by Jobs in Games.
 Updated daily by [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&utm_campaign=github-remote-game-dev-jobs).
@@ -12,6 +12,7 @@ Visit [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&
 
 | Company | Position | Location | Workplace | Type | Date |
 | ------- | -------- | -------- | --------- | ---- | ---- |
+| **[tobspr games](https://jobsingames.com/jobs/tobspr-games-principal-systems-designer-eb1bf226?utm_source=github&utm_medium=repo&utm_campaign=github-remote-game-dev-jobs)** | **[Principal Systems Designer](https://jobsingames.com/jobs/tobspr-games-principal-systems-designer-eb1bf226?utm_source=github&utm_medium=repo&utm_campaign=github-remote-game-dev-jobs)** | Remote - Germany | Remote | Full Time | Dec 2 |
 | **[PlayStation](https://jobsingames.com/jobs/playstation-fp-and-a-manager-operations-7751fe87?utm_source=github&utm_medium=repo&utm_campaign=github-remote-game-dev-jobs)** | **[FP&A Manager, Operations](https://jobsingames.com/jobs/playstation-fp-and-a-manager-operations-7751fe87?utm_source=github&utm_medium=repo&utm_campaign=github-remote-game-dev-jobs)** | USA-Remote Based | Remote | Full Time | Nov 25 |
 | **[PlayStation](https://jobsingames.com/jobs/playstation-sr-payroll-operations-specialist-e9b688c3?utm_source=github&utm_medium=repo&utm_campaign=github-remote-game-dev-jobs)** | **[Sr. Payroll Operations Specialist](https://jobsingames.com/jobs/playstation-sr-payroll-operations-specialist-e9b688c3?utm_source=github&utm_medium=repo&utm_campaign=github-remote-game-dev-jobs)** | United States, Remote | Remote | Full Time | Nov 9 |
 | **[PlayStation](https://jobsingames.com/jobs/playstation-commercial-manager-bf6db97b?utm_source=github&utm_medium=repo&utm_campaign=github-remote-game-dev-jobs)** | **[Commercial Manager](https://jobsingames.com/jobs/playstation-commercial-manager-bf6db97b?utm_source=github&utm_medium=repo&utm_campaign=github-remote-game-dev-jobs)** | United States, Remote | Remote | Full Time | Nov 9 |
@@ -25,12 +26,12 @@ Visit [Jobs in Games](https://jobsingames.com?utm_source=github&utm_medium=repo&
 
 ---
 
-**Current Stats:** 10 jobs | 100% remote | 4 companies | 0 salary ranges listed
+**Current Stats:** 11 jobs | 100% remote | 4 companies | 0 salary ranges listed
 _Note: Stats are based on the current generated GitHub snapshot._
 
 ## Archive
 
-- [2026-12-01 archive](archive/2026-12-01.md)
+- [2026-12-02 archive](archive/2026-12-02.md)
 
 ## About This Repository
 
